@@ -1,2 +1,2 @@
 Hello! This is Version 1.
-Let's see fetch usage now.
+Let's see fetch and pull usage now.
